@@ -15,6 +15,10 @@ jump directly to the specific functions, classes, and code chunks they need.
 - **Git**: Must be a git repository (respects `.gitignore` files)
 - **Add `.sourcerer/` to `.gitignore`**: This directory stores the embedded vector database
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/st3v3nmw-sourcerer-mcp).
+
 ## Installation
 
 ### Go
